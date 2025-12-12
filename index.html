@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pregunta especial</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h1>¿¡Pregunta especial!?</h1>
+    <p>Esto lo vengo pensando desde hace mucho para decirte, pero soy muy timido y me da penita
+            ¿TE GUSTARIAS SER MI NOVIA?🥺</p>
+
+    <div class="botones">
+      <a class="si" href="respuesta.html">Sí</a>
+      <button class="no" id="btnNo" onmouseover="mover()">No</button>
+    </div>
+  </div>
+
+  <script>
+    function mover(){
+      const b = document.getElementById("btnNo");
+      b.style.transform =
+        `translate(${Math.random()*200-100}px, ${Math.random()*200-100}px)`;
+    }
+  </script>
+
+</body>
+</html>

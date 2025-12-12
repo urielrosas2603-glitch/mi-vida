@@ -1,0 +1,76 @@
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg,#ff7aa2,#ffc0cb);
+}
+
+.card{
+  background:#fff;
+  padding:25px;
+  border-radius:20px;
+  width:320px;
+  text-align:center;
+  box-shadow:0 6px 15px rgba(0,0,0,.25);
+}
+
+.botones{
+  margin-top:20px;
+  position:relative;
+}
+
+.si{
+  background:#ff4f79;
+  color:white;
+  padding:10px 25px;
+  border-radius:10px;
+  text-decoration:none;
+  margin-right:10px;
+}
+
+.no{
+  background:#777;
+  color:white;
+  padding:10px 25px;
+  border:none;
+  border-radius:10px;
+  position:absolute;
+  cursor:pointer;
+}
+
+/* ❤️ Corazón */
+.corazon{
+  width:100px;
+  height:100px;
+  background:red;
+  position:relative;
+  margin:0 auto 15px;
+  transform:rotate(-45deg);
+  animation:latido 1s infinite;
+}
+
+.corazon::before,
+.corazon::after{
+  content:"";
+  width:100px;
+  height:100px;
+  background:red;
+  border-radius:50%;
+  position:absolute;
+}
+
+.corazon::before{ top:-50px; left:0; }
+.corazon::after{ left:50px; top:0; }
+
+@keyframes latido{
+  0%{ transform:rotate(-45deg) scale(1); }
+  50%{ transform:rotate(-45deg) scale(1.1); }
+  100%{ transform:rotate(-45deg) scale(1); }
+}
+
+.mensaje{
+  font-size:16px;
+}
